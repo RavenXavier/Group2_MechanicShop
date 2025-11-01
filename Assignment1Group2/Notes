@@ -1,0 +1,26 @@
+Assignment 3 TO DO's
+
+Create a Display Class
+    
+    What does this class do?
+    What information should it output?
+    When is the information displayed?
+
+Create a RepairReprt Class
+
+    What does this class do?
+        This classes purpose is to make a record commpleted of the type of car repaired, the mechanic who repaired it
+        ,the time it took to repair
+    What information should it output?
+    When is the information displayed
+
+Primitive data types
+-Passed values
+reates a new block in memory to do modification
+
+Non-Pimitive
+
+-Passed by ref , modifies what is already there
+
+a= cup
+int b = a means b is pointed to the same location in memory as a
